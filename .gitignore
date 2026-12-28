@@ -1,0 +1,36 @@
+# Compilação e o que o port cria ao rodar
+/build/
+/bin/
+/cache/
+/logs/
+/stardust.ini
+/pasta_do_jogo.txt
+/rpcs3.txt
+/resultado-dos-testes.txt
+/resultado-da-traducao.txt
+/resultado-do-steam-deck.txt
+/Super Stardust HD Deck.tar.gz
+/CMakeUserPresets.json
+/dist/
+/*.zip
+/*.rar
+/*.7z
+/*.tar.gz
+/*.exe
+/Publicar no GitHub.bat
+__pycache__/
+
+# Arquivos do jogo e tudo o que é gerado a partir deles: nunca publicar
+/jogo/*
+!/jogo/LEIA-ME.txt
+/traduzido/*
+!/traduzido/LEIA-ME.txt
+*.[Bb][Ii][Nn]
+*.[Ee][Ll][Ff]
+*.[Ss][Ee][Ll][Ff]
+*.[Pp][Kk][Gg]
+*.[Rr][Aa][Pp]
+*.[Rr][Ii][Ff]
+*.[Ee][Dd][Aa][Tt]
+*.[Uu][Nn][Ee][Dd][Aa][Tt]
+*.[Ss][Dd][Aa][Tt]

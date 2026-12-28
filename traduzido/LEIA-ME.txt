@@ -1,0 +1,9 @@
+O JOGO TRADUZIDO FICA AQUI
+
+O "Traduzir jogo.bat" transforma o EBOOT.ELF em código C++ e grava o resultado nesta pasta:
+
+  ppu_recomp.h e ppu_recomp_*.cpp    o programa principal, cerca de 13.800 funções
+  spu/                               os 27 programas da SPU
+  pronto.txt                         a versão do ps3recomp que fez a tradução. Sem ele, só os testes são compilados
+
+O que é gerado aqui vem do jogo e não pode ser publicado. O .gitignore já cuida disso.

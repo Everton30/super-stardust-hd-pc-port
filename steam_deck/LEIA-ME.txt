@@ -1,0 +1,40 @@
+SUPER STARDUST HD PARA STEAM DECK, POR EVERTON1989
+
+INSTALAR
+
+1. No Modo Desktop, copie o "Super Stardust HD Deck.tar.gz" para o Deck: por um pendrive, um cartão SD ou a rede.
+2. Clique nele com o botão direito (L2) e escolha Extrair > Extrair aqui. Pode ser na pasta pessoal ou num cartão SD
+   formatado pelo Deck. Num pendrive em exFAT ou NTFS, o jogo não abre.
+3. Entre na pasta "Super Stardust HD", abra o Instalar.sh com dois cliques e escolha Executar. Ele põe o jogo no menu e na
+   Steam.
+4. Volte ao Modo de Jogo: Biblioteca > Não Steam > Super Stardust HD - Everton1989.
+
+JOGAR
+
+O launcher é o mesmo do Windows. O direcional anda, A confirma, B volta e o botão Menu (☰) joga. Na primeira vez, ele
+escolhe 720p em tela cheia, que é o tamanho da tela do Deck. O jogo tem o formato 16:9, então sobram duas faixas finas,
+em cima e embaixo.
+
+  Analógico esquerdo   mover a nave
+  Analógico direito    atirar
+  L2                   impulso
+  R2                   bomba
+  L1 e R1              arma anterior e próxima arma
+  Menu (☰)             pausa
+
+Para fechar o jogo, use o botão Steam > Sair do jogo.
+
+VERSÃO NOVA
+
+Extraia por cima da pasta. Os saves, as opções e o atalho da Steam continuam.
+
+SAVES
+
+Os saves do PC vêm na pasta saves-do-pc e valem até o jogo gravar os do Deck, que ficam em jogo/dev_hdd0/home. Para guardar
+uma cópia, copie essa pasta.
+
+SE ALGO DER ERRADO
+
+O log da última partida é o logs/stardust_log.txt. As cinco anteriores ficam ao lado.
+
+Esta pasta tem o seu jogo e a sua licença: é só para o seu uso e não pode ser publicada.

@@ -1,0 +1,43 @@
+ONDE FICA O JOGO
+
+Em qualquer lugar do PC. No launcher, aperte "Escolher..." e mostre a pasta NPEA00014 do seu dump, com a atualização 6.00.
+O port só lê o que está nela. O que ele abre do jogo, as opções e os saves ficam aqui, na pasta jogo.
+
+Se preferir o jogo dentro do port, copie a pasta NPEA00014 para dentro de "dev_hdd0/game". Fica assim:
+
+     jogo/dev_hdd0/game/NPEA00014/PARAM.SFO
+     jogo/dev_hdd0/game/NPEA00014/USRDIR/EBOOT.BIN
+     jogo/dev_hdd0/game/NPEA00014/USRDIR/(os outros arquivos do jogo)
+
+O JOGO ABERTO
+
+O EBOOT.BIN vem protegido. No primeiro JOGAR, o port pede ao RPCS3 para abrir. Se preferir fazer à mão, use Utilities >
+Decrypt PS3 Binaries no RPCS3 e escolha o EBOOT.BIN: o EBOOT.elf que aparece ao lado dele também serve.
+
+SE O EBOOT FOI MODIFICADO
+
+Nas cópias preparadas para consoles desbloqueados, a conferência da licença costuma vir desligada. O port devolve os
+valores originais e confere o arquivo inteiro. Se a mudança for outra, ele avisa. Aí é preciso baixar o jogo de novo
+pela lista de downloads da sua conta da PSN. Guarde antes uma cópia da pasta do jogo e dos saves, e atenção: entrar na
+PSN com o console desbloqueado pode levar ao banimento da conta ou do console.
+
+A LICENÇA
+
+Sem a licença de quem comprou, o jogo é só a versão de demonstração. O arquivo dela é este:
+
+  EP9000-NPEA00014_00-STARDUSTFULL0001.rap
+
+1. Ele sai do PS3 pelo Apollo Save Tool: User Backup > Export Licenses > Export all licenses as .RAPs. Os arquivos .rap
+   ficam em /dev_hdd0/home/0000000x/exdata, em que x é o número do seu usuário no PS3.
+2. Copie o arquivo para esta pasta, ao lado deste LEIA-ME.
+3. Aperte JOGAR no launcher. O port põe a licença no RPCS3 e pede para ele abrir o jogo completo. Leva alguns segundos,
+   e só na primeira vez. O launcher passa a dizer "jogo completo".
+
+O guia do RPCS3 mostra como copiar a pasta e a licença:
+https://wiki.rpcs3.net/index.php?title=Help:Dumping_PlayStation_3_games
+
+OS SAVES
+
+Ficam em jogo/dev_hdd0/home. Para guardar uma cópia, copie essa pasta.
+
+Nada do que você puser nesta pasta vai para o Git.

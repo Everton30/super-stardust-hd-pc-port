@@ -1,0 +1,54 @@
+{
+    "version": 6,
+    "cmakeMinimumRequired": { "major": 3, "minor": 28, "patch": 0 },
+    "configurePresets": [
+        {
+            "name": "windows",
+            "displayName": "Windows (clang-cl)",
+            "description": "Abra o \"x64 Native Tools Command Prompt for VS 2022\" antes",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/windows",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "clang-cl",
+                "CMAKE_CXX_COMPILER": "clang-cl"
+            },
+            "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" }
+        },
+        {
+            "name": "msys2",
+            "displayName": "Windows (Clang do MSYS2)",
+            "description": "Com a pasta clang64/bin do MSYS2 no PATH",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/msys2",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "clang",
+                "CMAKE_CXX_COMPILER": "clang++"
+            },
+            "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" }
+        },
+        {
+            "name": "linux",
+            "displayName": "Linux (clang)",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/linux",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "clang",
+                "CMAKE_CXX_COMPILER": "clang++"
+            },
+            "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Linux" }
+        }
+    ],
+    "buildPresets": [
+        { "name": "windows", "configurePreset": "windows" },
+        { "name": "msys2", "configurePreset": "msys2" },
+        { "name": "linux", "configurePreset": "linux" }
+    ],
+    "testPresets": [
+        { "name": "windows", "configurePreset": "windows", "output": { "outputOnFailure": true } },
+        { "name": "msys2", "configurePreset": "msys2", "output": { "outputOnFailure": true } },
+        { "name": "linux", "configurePreset": "linux", "output": { "outputOnFailure": true } }
+    ]
+}
